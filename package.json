@@ -1,0 +1,12 @@
+{
+  "name": "js-academy",
+  "version": "1.0.0",
+  "description": "A beginner-friendly JavaScript learning website built with HTML, CSS and Vanilla JavaScript",
+  "type": "module",
+  "scripts": {
+    "format": "prettier --write index.html style.css script.js modules.js package.json"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.3"
+  }
+}

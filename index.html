@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Academy — ისწავლე JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">JS</span> Academy</a>
+    <nav>
+      <a href="#lessons">ლექციები</a>
+      <a href="#practice">პრაქტიკა</a>
+      <a href="#about">პროექტის შესახებ</a>
+    </nav>
+    <div class="top-progress"><span id="progressText">0 / 8 დასრულებული</span><div class="progress-track"><div id="progressBar"></div></div></div>
+  </header>
+
+  <main id="maincontent">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">LEARN · PRACTICE · BUILD</p>
+        <h1>ვისწავლოთ <span>JavaScript-ით</span> JavaScript-ი</h1>
+        <a class="primary-button" href="#lessons">დაიწყე სწავლა <span>→</span></a>
+      </div>
+      <div class="code-card">
+        <div class="code-top"><span></span><span></span><span></span><small>hello-world.js</small></div>
+        <pre><code><span class="code-purple">const</span> student = {
+  name: <span class="code-green">"ელენე"</span>,
+  goal: <span class="code-green">"Learn JavaScript"</span>
+};
+
+<span class="code-purple">function</span> <span class="code-yellow">startLearning</span>() {
+  <span class="code-purple">return</span> <span class="code-green">"Let's code!"</span>;
+}
+
+console.log(startLearning());</code></pre>
+        <div class="code-status"><span class="status-dot"></span> Ready to learn</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>08</strong><span>ლექცია</span></div>
+      <div><strong>100%</strong><span>პრაქტიკული სწავლა</span></div>
+      <div><strong>∞</strong><span>შესაძლებლობა</span></div>
+    </section>
+
+    <section class="section" id="lessons">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR LEARNING PATH</p><h2>ლექციები</h2></div>
+        <p>აირჩიე თემა და დაიწყე პრაქტიკა.</p>
+      </div>
+      <div class="lesson-layout">
+        <aside class="lesson-menu" id="lessonMenu">
+          <button class="lesson-link active" data-lesson="1"><span>01</span> JavaScript საფუძვლები</button>
+          <button class="lesson-link" data-lesson="2"><span>02</span> მასივები</button>
+          <button class="lesson-link" data-lesson="3"><span>03</span> DOM</button>
+          <button class="lesson-link" data-lesson="4"><span>04</span> Events და Forms</button>
+          <button class="lesson-link" data-lesson="5"><span>05</span> OOP</button>
+          <button class="lesson-link" data-lesson="6"><span>06</span> Classes და Async</button>
+          <button class="lesson-link" data-lesson="7"><span>07</span> Modules და Node.js</button>
+          <button class="lesson-link" data-lesson="8"><span>08</span> TypeScript კონცეფციები</button>
+        </aside>
+
+        <div class="lesson-content">
+          <article class="lesson-panel active" data-panel="1">
+            <div class="lesson-title"><span class="lesson-number">LECTURE 01</span><span class="complete-label" id="completeLabel1">NOT COMPLETED</span></div>
+            <h3>JavaScript საფუძვლები</h3>
+            <p>ცვლადები, მონაცემთა ტიპები, ოპერატორები, პირობითი ოპერატორები, ციკლები და ფუნქციები.</p>
+            <div class="topic-tags"><span>let / const</span><span>if / switch</span><span>for / while</span><span>functions</span><span>arrow functions</span><span>hoisting</span></div>
+            <div class="learning-note">
+              <h4>მოკლე ახსნა</h4>
+              <p>ცვლადი ინახავს მონაცემს. <code>const</code> გამოიყენე მაშინ, როცა ცვლადის ხელახლა მინიჭებას არ აპირებ; <code>let</code> — როცა მნიშვნელობა შეიცვლება. ფუნქცია კოდის ხელახლა გამოყენების საშუალებას გვაძლევს, ხოლო <code>if</code> და ციკლები მართავენ პროგრამის მიმდინარეობას.</p>
+            </div>
+            <div class="exercise-box">
+              <h4>შეამოწმე შენი ცოდნა</h4>
+              <div class="exercise-question" data-correct="B" data-feedback="let-ის მნიშვნელობის ხელახლა მინიჭება შეიძლება; const-ის — არა.">
+                <p><strong>სავარჯიშო 1.</strong> რომელი ცვლადს შეიძლება ხელახლა მივანიჭოთ მნიშვნელობა?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">const</button><button type="button" data-answer="B">let</button><button type="button" data-answer="C">ორივე</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+              <div class="exercise-question" data-correct="A" data-feedback="რიცხვების შეკრების შედეგია 8.">
+                <p><strong>სავარჯიშო 2.</strong> რას აბრუნებს ეს კოდი: <code>5 + 3</code>?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">8</button><button type="button" data-answer="B">53</button><button type="button" data-answer="C">15</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+            </div>
+            <div class="practice-box">
+              <h4>გამოსცადე ფუნქცია</h4>
+              <label for="nameInput">შენი სახელი</label>
+              <div class="input-row"><input id="nameInput" type="text" placeholder="მაგ. ელენე"><button id="greetButton">მისალმება</button></div>
+              <p class="result" id="greetResult">შედეგი აქ გამოჩნდება.</p>
+              <div class="mini-code"><code>const greet = (name) =&gt; `გამარჯობა, ${name}!`;</code></div>
+            </div>
+            <button class="complete-button" data-complete="1">მოვნიშნოთ დასრულებულად ✓</button>
+          </article>
+
+          <article class="lesson-panel" data-panel="2">
+            <div class="lesson-title"><span class="lesson-number">LECTURE 02</span><span class="complete-label" id="completeLabel2">NOT COMPLETED</span></div>
+            <h3>მასივები და მათი მეთოდები</h3>
+            <p>მასივი ინახავს რამდენიმე მნიშვნელობას. შეგიძლია დაამატო, წაშალო, გაფილტრო, დაალაგო ან გარდაქმნა ელემენტები.</p>
+            <div class="topic-tags"><span>push / pop</span><span>shift / unshift</span><span>splice / slice</span><span>map / filter</span><span>sort / includes</span><span>spread / rest</span></div>
+            <div class="learning-note">
+              <h4>მოკლე ახსნა</h4>
+              <p>მასივი არის მნიშვნელობების სია. <code>push()</code> ამატებს ელემენტს ბოლოში, <code>pop()</code> შლის ბოლო ელემენტს. <code>map()</code> ქმნის გარდაქმნილ მასივს, <code>filter()</code> კი ტოვებს მხოლოდ პირობის შესაბამის ელემენტებს.</p>
+            </div>
+            <div class="exercise-box">
+              <h4>შეამოწმე შენი ცოდნა</h4>
+              <div class="exercise-question" data-correct="B" data-feedback="push() ამატებს ელემენტს მასივის ბოლოში.">
+                <p><strong>სავარჯიშო 1.</strong> რომელი მეთოდი ამატებს ელემენტს მასივის ბოლოში?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">pop()</button><button type="button" data-answer="B">push()</button><button type="button" data-answer="C">shift()</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+              <div class="exercise-question" data-correct="C" data-feedback="filter() აბრუნებს ახალ მასივს, რომელშიც მხოლოდ პირობის შესაბამისი ელემენტებია.">
+                <p><strong>სავარჯიშო 2.</strong> რას აკეთებს filter()?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">ყველა ელემენტს შლის</button><button type="button" data-answer="B">ელემენტებს ალაგებს</button><button type="button" data-answer="C">პირობის შესაბამის ელემენტებს ტოვებს</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+            </div>
+            <div class="practice-box">
+              <h4>Student list</h4>
+              <div class="input-row"><input id="studentInput" type="text" placeholder="სტუდენტის სახელი"><button id="addStudent">დამატება</button></div>
+              <ul class="student-list" id="studentList"></ul>
+              <div class="button-row">
+                <button class="secondary-button" id="sortStudents">დალაგება A–Z</button>
+                <button class="secondary-button" id="filterStudents">სახელები 4+ ასოთი</button>
+                <button class="secondary-button" id="resetStudents">Reset</button>
+              </div>
+              <p class="result" id="arrayResult">მასივის მოქმედებები აქ გამოჩნდება.</p>
+            </div>
+            <button class="complete-button" data-complete="2">მოვნიშნოთ დასრულებულად ✓</button>
+          </article>
+
+          <article class="lesson-panel" data-panel="3">
+            <div class="lesson-title"><span class="lesson-number">LECTURE 03</span><span class="complete-label" id="completeLabel3">NOT COMPLETED</span></div>
+            <h3>DOM — HTML-ის მართვა JavaScript-ით</h3>
+            <p>DOM გვაძლევს საშუალებას ვიპოვოთ HTML ელემენტები, შევცვალოთ ტექსტი, ატრიბუტები, სტილები და დავამატოთ ახალი ელემენტები.</p>
+            <div class="topic-tags"><span>querySelector</span><span>parent / children</span><span>attributes</span><span>classList</span><span>createElement</span><span>append</span></div>
+            <div class="learning-note">
+              <h4>მოკლე ახსნა</h4>
+              <p>DOM არის HTML დოკუმენტის ობიექტური წარმოდგენა. <code>querySelector()</code> პოულობს ელემენტს CSS სელექტორით, <code>textContent</code> ცვლის მის ტექსტს, ხოლო <code>createElement()</code> ქმნის ახალ HTML ელემენტს.</p>
+            </div>
+            <div class="exercise-box">
+              <h4>შეამოწმე შენი ცოდნა</h4>
+              <div class="exercise-question" data-correct="A" data-feedback="querySelector() აბრუნებს პირველ ელემენტს, რომელიც სელექტორს ემთხვევა.">
+                <p><strong>სავარჯიშო 1.</strong> რომელი მეთოდი პოულობს პირველ შესაბამის ელემენტს?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">querySelector()</button><button type="button" data-answer="B">createElement()</button><button type="button" data-answer="C">append()</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+              <div class="exercise-question" data-correct="B" data-feedback="textContent კითხულობს ან ცვლის ელემენტის ტექსტურ შიგთავსს.">
+                <p><strong>სავარჯიშო 2.</strong> რომელი property ცვლის ელემენტის ტექსტს?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">classList</button><button type="button" data-answer="B">textContent</button><button type="button" data-answer="C">parentElement</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+            </div>
+            <div class="practice-box">
+              <h4>შეცვალე ეს ბარათი</h4>
+              <div class="demo-card" id="domCard"><strong id="domTitle">ჩემი პირველი DOM ბარათი</strong><p id="domText">ეს ტექსტი JavaScript-ით შეიცვლება.</p></div>
+              <div class="button-row"><button id="changeDom">ტექსტის შეცვლა</button><button class="secondary-button" id="toggleDom">ფერის შეცვლა</button><button class="secondary-button" id="addDom">ახალი ელემენტი</button></div>
+              <div id="domExtra" class="dom-extra"></div>
+              <p class="result" id="domResult">DOM ელემენტების რაოდენობა: —</p>
+            </div>
+            <button class="complete-button" data-complete="3">მოვნიშნოთ დასრულებულად ✓</button>
+          </article>
+
+          <article class="lesson-panel" data-panel="4">
+            <div class="lesson-title"><span class="lesson-number">LECTURE 04</span><span class="complete-label" id="completeLabel4">NOT COMPLETED</span></div>
+            <h3>Browser Events და Forms</h3>
+            <p>მოვლენები რეაგირებს მომხმარებლის მოქმედებებზე: დაკლიკება, აკრეფა, ფორმის გაგზავნა, ფოკუსის ცვლილება და სხვა.</p>
+            <div class="topic-tags"><span>click</span><span>input / change</span><span>submit</span><span>focus / blur</span><span>bubbling</span><span>DOMContentLoaded</span></div>
+            <div class="learning-note">
+              <h4>მოკლე ახსნა</h4>
+              <p>Event არის მოვლენა, მაგალითად click, input ან submit. <code>addEventListener()</code> უსმენს მოვლენას და იძახებს ფუნქციას. ფორმის submit-ისას <code>preventDefault()</code> აჩერებს ბრაუზერის ნაგულისხმევ გაგზავნას.</p>
+            </div>
+            <div class="exercise-box">
+              <h4>შეამოწმე შენი ცოდნა</h4>
+              <div class="exercise-question" data-correct="A" data-feedback="addEventListener() აკავშირებს ფუნქციას კონკრეტულ მოვლენასთან.">
+                <p><strong>სავარჯიშო 1.</strong> რომელი მეთოდი ამატებს event listener-ს?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">addEventListener()</button><button type="button" data-answer="B">querySelector()</button><button type="button" data-answer="C">setAttribute()</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+              <div class="exercise-question" data-correct="B" data-feedback="preventDefault() აჩერებს ბრაუზერის ნაგულისხმევ მოქმედებას, მაგალითად ფორმის ჩვეულებრივ გაგზავნას.">
+                <p><strong>სავარჯიშო 2.</strong> რას აკეთებს preventDefault()?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">გვერდს აახლებს</button><button type="button" data-answer="B">აჩერებს ნაგულისხმევ მოქმედებას</button><button type="button" data-answer="C">შლის ფორმას</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+            </div>
+            <div class="practice-box">
+              <h4>მინი ფორმა</h4>
+              <form id="signupForm">
+                <label for="emailInput">ელფოსტა</label><input id="emailInput" type="email" placeholder="name@example.com" required>
+                <label for="courseSelect">აირჩიე კურსი</label>
+                <select id="courseSelect"><option value="JavaScript">JavaScript</option><option value="DOM">DOM</option><option value="OOP">OOP</option></select>
+                <button type="submit">გაგზავნა</button>
+              </form>
+              <p class="result" id="formResult">შეავსე ფორმა და გაგზავნე.</p>
+              <p class="event-counter">Input event: <strong id="inputCounter">0</strong></p>
+            </div>
+            <button class="complete-button" data-complete="4">მოვნიშნოთ დასრულებულად ✓</button>
+          </article>
+
+          <article class="lesson-panel" data-panel="5">
+            <div class="lesson-title"><span class="lesson-number">LECTURE 05</span><span class="complete-label" id="completeLabel5">NOT COMPLETED</span></div>
+            <h3>Object-Oriented Programming</h3>
+            <p>OOP კოდს ობიექტების გარშემო აწყობს. ძირითადი პრინციპებია აბსტრაქცია, ინკაფსულაცია, მემკვიდრეობა და პოლიმორფიზმი.</p>
+            <div class="topic-tags"><span>objects</span><span>this</span><span>constructor</span><span>prototype</span><span>getters / setters</span><span>4 principles</span></div>
+            <div class="learning-note">
+              <h4>მოკლე ახსნა</h4>
+              <p>OOP პროგრამას ობიექტების გარშემო აწყობს. Constructor ქმნის ობიექტის საწყის მდგომარეობას, <code>this</code> მიუთითებს მიმდინარე ობიექტზე, ხოლო prototype საშუალებას გვაძლევს ობიექტებს საერთო მეთოდები გავუზიაროთ.</p>
+            </div>
+            <div class="exercise-box">
+              <h4>შეამოწმე შენი ცოდნა</h4>
+              <div class="exercise-question" data-correct="A" data-feedback="new ქმნის ახალ ობიექტს და იძახებს constructor function-ს.">
+                <p><strong>სავარჯიშო 1.</strong> რომელი keyword ქმნის ობიექტს constructor function-იდან?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">new</button><button type="button" data-answer="B">this</button><button type="button" data-answer="C">static</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+              <div class="exercise-question" data-correct="B" data-feedback="მემკვიდრეობა საშუალებას აძლევს კლასს მიიღოს სხვა კლასის თვისებები და მეთოდები.">
+                <p><strong>სავარჯიშო 2.</strong> რომელი პრინციპი გულისხმობს კლასიდან თვისებებისა და მეთოდების მიღებას?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">პოლიმორფიზმი</button><button type="button" data-answer="B">მემკვიდრეობა</button><button type="button" data-answer="C">აბსტრაქცია</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+            </div>
+            <div class="practice-box">
+              <h4>OOP — სტუდენტის ობიექტი</h4>
+              <div class="input-row"><input id="oopName" type="text" placeholder="სახელი"><input id="oopScore" type="number" min="0" max="100" placeholder="ქულა"><button id="createStudent">შექმნა</button></div>
+              <div id="oopResult" class="result">შექმენი სტუდენტის ობიექტი.</div>
+            </div>
+            <button class="complete-button" data-complete="5">მოვნიშნოთ დასრულებულად ✓</button>
+          </article>
+
+          <article class="lesson-panel" data-panel="6">
+            <div class="lesson-title"><span class="lesson-number">LECTURE 06</span><span class="complete-label" id="completeLabel6">NOT COMPLETED</span></div>
+            <h3>Classes, Inheritance და Async JavaScript</h3>
+            <p>Class არის ობიექტების შესაქმნელი შაბლონი. Async ოპერაციები საშუალებას გვაძლევს არ დავბლოკოთ გვერდი მონაცემების ჩატვირთვისას.</p>
+            <div class="topic-tags"><span>class / extends</span><span>super</span><span>static</span><span>#private</span><span>Promise</span><span>fetch</span><span>async / await</span></div>
+            <div class="learning-note">
+              <h4>მოკლე ახსნა</h4>
+              <p>Class არის ობიექტების შესაქმნელი შაბლონი. <code>extends</code> გამოიყენება მემკვიდრეობისთვის, <code>super()</code> იძახებს მშობელი კლასის constructor-ს. Promise წარმოადგენს მომავალში მისაღებ შედეგს, ხოლო async/await ასინქრონულ კოდს უფრო წაკითხვადს ხდის.</p>
+            </div>
+            <div class="exercise-box">
+              <h4>შეამოწმე შენი ცოდნა</h4>
+              <div class="exercise-question" data-correct="A" data-feedback="extends აკავშირებს შვილობილ კლასს მშობელ კლასთან.">
+                <p><strong>სავარჯიშო 1.</strong> რომელი keyword გამოიყენება მემკვიდრეობისთვის class-ებში?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">extends</button><button type="button" data-answer="B">export</button><button type="button" data-answer="C">await</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+              <div class="exercise-question" data-correct="B" data-feedback="Promise წარმოადგენს ასინქრონული ოპერაციის მომავალ შედეგს ან შეცდომას.">
+                <p><strong>სავარჯიშო 2.</strong> რას აბრუნებს Promise?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">მხოლოდ string-ს</button><button type="button" data-answer="B">მომავალში მიღებულ შედეგს</button><button type="button" data-answer="C">HTML ელემენტს</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+            </div>
+            <div class="practice-box">
+              <h4>Async demo</h4>
+              <p>ღილაკი Promise-ის საშუალებით მცირე დაყოვნების შემდეგ აბრუნებს შეტყობინებას.</p>
+              <button id="asyncButton">გაუშვი async ფუნქცია</button>
+              <p class="result" id="asyncResult">მზად არის.</p>
+              <button class="secondary-button" id="fetchButton">Fetch-ით მოიტანე სატესტო პოსტი</button>
+              <p class="result" id="fetchResult">Fetch-ის შედეგი აქ გამოჩნდება.</p>
+            </div>
+            <button class="complete-button" data-complete="6">მოვნიშნოთ დასრულებულად ✓</button>
+          </article>
+
+          <article class="lesson-panel" data-panel="7">
+            <div class="lesson-title"><span class="lesson-number">LECTURE 07</span><span class="complete-label" id="completeLabel7">NOT COMPLETED</span></div>
+            <h3>Modules, Node.js და Build Tools</h3>
+            <p>Modules კოდს რამდენიმე ფაილად ყოფს. export-ით ფუნქციას ვაზიარებთ, import-ით კი სხვა ფაილში ვიყენებთ.</p>
+            <div class="topic-tags"><span>export</span><span>import</span><span>default export</span><span>Node.js</span><span>NVM</span><span>Prettier</span></div>
+            <div class="learning-note">
+              <h4>მოკლე ახსნა</h4>
+              <p>Module კოდს ცალკე ფაილებად ყოფს. <code>export</code> სხვა ფაილში გამოსაყენებელ მნიშვნელობას აზიარებს, <code>import</code> კი მას შემოაქვს. Node.js JavaScript-ს ბრაუზერის გარეთ გაშვების საშუალებას გვაძლევს; Prettier კოდს აფორმატებს.</p>
+            </div>
+            <div class="exercise-box">
+              <h4>შეამოწმე შენი ცოდნა</h4>
+              <div class="exercise-question" data-correct="A" data-feedback="import სხვა მოდულიდან შემოაქვს export-ით გაზიარებული მნიშვნელობა.">
+                <p><strong>სავარჯიშო 1.</strong> რომელი keyword შემოაქვს export-ით გაზიარებული ფუნქცია?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">import</button><button type="button" data-answer="B">return</button><button type="button" data-answer="C">extends</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+              <div class="exercise-question" data-correct="A" data-feedback="Prettier ავტომატურად ასწორებს კოდის ფორმატირებას.">
+                <p><strong>სავარჯიშო 2.</strong> რას აკეთებს Prettier?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">კოდს აფორმატებს</button><button type="button" data-answer="B">ბაზას ქმნის</button><button type="button" data-answer="C">ბრაუზერს ხსნის</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+            </div>
+            <div class="practice-box">
+              <h4>კავშირი modules.js ფაილთან</h4>
+              <button id="moduleGreet">გამოიყენე imported function</button>
+              <p class="result" id="moduleResult">მონაცემები modules.js-დან გამოჩნდება.</p>
+              <div class="mini-code"><code>import { greet } from "./modules.js";</code></div>
+              <p class="small-note">ეს პროექტი იყენებს ES Modules-ს. გაუშვი Live Server-ით და არა file:// მისამართიდან.</p>
+            </div>
+            <button class="complete-button" data-complete="7">მოვნიშნოთ დასრულებულად ✓</button>
+          </article>
+
+          <article class="lesson-panel" data-panel="8">
+            <div class="lesson-title"><span class="lesson-number">LECTURE 08</span><span class="complete-label" id="completeLabel8">NOT COMPLETED</span></div>
+            <h3>TypeScript-ის იდეები JavaScript-ში</h3>
+            <div class="topic-tags"><span>typeof</span><span>Array.isArray</span><span>validation</span><span>union-like checks</span><span>reusable functions</span></div>
+            <div class="learning-note">
+              <h4>მოკლე ახსნა</h4>
+              <p>TypeScript JavaScript-ს ტიპების სისტემას ამატებს. <code>typeof</code> ამოწმებს მნიშვნელობის ტიპს, <code>Array.isArray()</code> კი ამოწმებს, არის თუ არა მნიშვნელობა მასივი. ვალიდაცია მონაცემების სისწორეს ამოწმებს.</p>
+            </div>
+            <div class="exercise-box">
+              <h4>შეამოწმე შენი ცოდნა</h4>
+              <div class="exercise-question" data-correct="B" data-feedback="Array.isArray(value) აბრუნებს true-ს, თუ value მასივია.">
+                <p><strong>სავარჯიშო 1.</strong> როგორ ვამოწმებთ, არის თუ არა value მასივი?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">typeof value === 'array'</button><button type="button" data-answer="B">Array.isArray(value)</button><button type="button" data-answer="C">value.isArray()</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+              <div class="exercise-question" data-correct="A" data-feedback="რიცხვითი მნიშვნელობისთვის typeof აბრუნებს სტრიქონს 'number'.">
+                <p><strong>სავარჯიშო 2.</strong> რას აბრუნებს typeof 25?</p>
+                <div class="exercise-options"><button type="button" data-answer="A">number</button><button type="button" data-answer="B">string</button><button type="button" data-answer="C">object</button></div>
+                <p class="exercise-feedback">აირჩიე პასუხი.</p>
+              </div>
+            </div>
+            <div class="practice-box">
+              <h4>მონაცემების ტიპის შემოწმება</h4>
+              <div class="input-row"><input id="typeInput" type="text" placeholder="შეიყვანე მნიშვნელობა"><button id="checkType">შეამოწმე</button></div>
+              <p class="result" id="typeResult">შედეგი აქ გამოჩნდება.</p>
+              <div class="mini-code"><code>function isValidScore(value) { return typeof value === "number" &amp;&amp; value &gt;= 0 &amp;&amp; value &lt;= 100; }</code></div>
+            </div>
+            <button class="complete-button" data-complete="8">მოვნიშნოთ დასრულებულად ✓</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section practice-section" id="practice">
+      <div class="section-heading"><div><p class="eyebrow">TEST YOURSELF</p><h2>სწრაფი სავარჯიშო</h2></div><p>შეამოწმე, რამდენად კარგად გახსოვს JavaScript.</p></div>
+      <div class="quiz-card">
+        <div class="quiz-top"><span id="quizNumber">QUESTION 1 / 10</span><span id="quizScore">ქულა: 0</span></div>
+        <h3 id="quizQuestion">რომელი keyword გამოიყენება ისეთი ცვლადისთვის, რომლის მნიშვნელობაც შეიძლება შეიცვალოს?</h3>
+        <div id="quizAnswers" class="quiz-answers">
+          <button data-answer="const">const</button><button data-answer="let">let</button><button data-answer="function">function</button>
+        </div>
+        <p id="quizFeedback" class="result">აირჩიე სწორი პასუხი.</p>
+        <button id="nextQuestion" class="secondary-button" disabled>შემდეგი კითხვა →</button>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <p class="eyebrow">ABOUT THIS PROJECT</p>
+      <h2>ისწავლე კეთებით.</h2>
+      <p>JS Academy არის სასწავლო ვებგვერდი, რომელიც შექმნილია HTML, CSS და Vanilla JavaScript-ის გამოყენებით. პროექტში წარმოდგენილია ლექციების ძირითადი თემები და ინტერაქტიული სავარჯიშოები.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">JS</span> Academy</a><span>Made with JavaScript · 2026</span></footer>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
